@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Registro</title>
+  <style>
+    
+    form {
+      width: 350px;
+      margin: 50px auto;
+      padding: 20px;
+      border: 2px solid #af4ca7;
+      border-radius: 12px;
+      background-color: #f9f9f9;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #555;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #af4c93;
+      box-shadow: 0 0 5px rgba(232, 61, 198, 0.5);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #a84caf;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #9933be;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="procesar.php" method="post">
+    <h1>Registro de Curso</h1>
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <label for="curso">Selecciona un curso:</label>
+    <select id="curso" name="curso" required>
+      <option value="">--Selecciona--</option>
+      <option value="html">HTML Básico</option>
+      <option value="css">CSS Avanzado</option>
+      <option value="js">JavaScript</option>
+    </select>
+
+    <label for="comentarios">Comentarios:</label>
+    <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+</body>
+</html>
